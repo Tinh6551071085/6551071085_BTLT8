@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>checkJob</title>
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+  <link rel="stylesheet" href="../Styles/bai21.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h2>WORK TO-DOS</h2>
+        <p>Enter text into the input field to add items to your list.</p>
+        <p>Click the item to mark it as complete.</p>
+        <p>Click the "X" to remove the item from your list.</p>
+
+        <div class="input-row">
+            <input type="text" id="task-input" placeholder="New Item...">
+            <button id="add-btn"><i class="check"></i></button>
+        </div>
+
+        <ul id="task-list">
+            <li class="completed">Làm Bài Tập Làm Thêm<span>X</span></li>
+            <li>Học Lập Trình Web<span>X</span></li>
+        </ul>
+    </div>
+
+    <script src="../Scripts/bai21.js"></script>
+</body>
+
+</html>

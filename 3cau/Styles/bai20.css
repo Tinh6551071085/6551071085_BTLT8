@@ -1,0 +1,35 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.slider img{
+  overflow: hidden;
+   display: none;
+}
+
+.slides {
+  display: flex;
+ 
+}
+
+.slides img {
+  width: 300px;
+  height: 200px;
+  border: 1px solid;
+  object-fit: cover;
+}
+
+
+
+#prev { left: 100px; }
+#next { right: 100px; }
+
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Thêm và xóa hàng trong Table </title>
+  <link rel="stylesheet" href="//code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+
+  <link rel="stylesheet" type="text/css" href="../Styles/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+
+</head>
+
+<body style="border:1px solid grey">
+  <h2>Quản lý thông tin user</h2>
+  <form>
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="email" placeholder="Email Address">
+    <input type="text" placeholder="Birthdate" id="datepicker">
+    <input type="button" class="add-row" value="Add Row" id="Add_Row">
+  </form>
+  <table id="table" border="1">
+    <thead id="thead">
+      <tr>
+        <th>Tên</th>
+        <th>Email</th>
+        <th>Ngày sinh</th>
+      </tr>
+    </thead>
+    <tbody id="tbody">
+
+    </tbody>
+  </table>
+
+  <button type="button" class="deleterow" id="delete_row">Delete Row</button>
+  <script src="../Scripts/bai16.js"></script>
+</body>
+
+</html>
